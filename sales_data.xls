@@ -1,0 +1,11 @@
+Order ID,Category,Region,Product Name,Sales
+1,Furniture,East,Chair,200
+2,Technology,West,Laptop,800
+3,Office Supplies,South,Pen,50
+4,Furniture,North,Table,300
+5,Technology,East,Phone,600
+6,Office Supplies,West,Notebook,100
+7,Furniture,South,Sofa,700
+8,Technology,North,Keyboard,150
+9,Office Supplies,East,Paper,80
+10,Furniture,West,Cupboard,500
